@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "previous_urls": [
     "https://guga.or.jp/outline/",
     "https://aws.amazon.com/jp/blogs/news/september-2026-new-offerings/",
@@ -249,7 +249,13 @@
     "https://www.sanin-chuo.co.jp/articles/-/1123654",
     "https://www.nikkei.com/article/DGXZQOUA267DC0W6A121C2000000/",
     "https://www.beloud.com/news/149631254",
-    "https://www.aibbtokyo.com/"
+    "https://www.aibbtokyo.com/",
+    "https://www.jdla.org/news/20261113001/",
+    "https://www.sakura.ad.jp/ai-certification/",
+    "https://www.aboutamazon.com/news/aws/what-is-aws-reinvent",
+    "https://www.mod.go.jp/j/press/kisha/2026/1115a_r.html",
+    "https://monoist.itmedia.co.jp/mn/articles/2611/27/news095.html",
+    "https://itmedia.co.jp/aiplus/article/2611/27/2000003505"
   ],
   "previous_titles": [
     "生成AIパスポート10月試験、申込は本日9/30 23:59まで",
@@ -541,6 +547,15 @@
     "E資格 2027年第1回 申込12/1開始見込み（再掲・11/29）",
     "京都 AI基礎セミナー 12/7（申込12/1まで・再掲・11/29）",
     "AI法改正案の骨子がまとまる ― 国の権限強化・事業者への罰則導入（人工知能戦略専門調査会 11/27）",
-    "AIBB東京 2026 冬（12/9・10・渋谷）"
+    "AIBB東京 2026 冬（12/9・10・渋谷）",
+    "AWS DVA-C02 本日11/30最終受験日（再掲・11/30）",
+    "E資格 2027#1 申込12/1開始（再掲・11/30）",
+    "AIイノベーション検定 団体申込12/2締切・個人受検12/3〜6（再掲・11/30）",
+    "G検定 2027#1 団体申込12/25・個人1/8締切",
+    "さくらのAI検定 次回申込12/21開始予定",
+    "AWS re:Invent 2026 開幕・基調講演日程",
+    "防衛省「Defense AI Vision」11月末めど公表へ",
+    "政府、目視・検査のAI代替へ規制見直し5原則（MONOist）",
+    "生成AI登場で人員増えた部門・減った部門 デロイト調査（ITmedia AI+）"
   ]
 }
