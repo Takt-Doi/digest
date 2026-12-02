@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "previous_urls": [
     "https://guga.or.jp/outline/",
     "https://aws.amazon.com/jp/blogs/news/september-2026-new-offerings/",
@@ -259,7 +259,14 @@
     "https://aws.amazon.com/certification/certified-developer-associate/",
     "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
     "https://www.sbbit.jp/article/cont1/188419",
-    "https://asianews.network/japans-defence-ministry-to-adopt-defence-ai-vision-policy-starting-this-month/"
+    "https://asianews.network/japans-defence-ministry-to-adopt-defence-ai-vision-policy-starting-this-month/",
+    "https://pr.bmc-net.jp/2026/11/19/trend-seminar-202612/",
+    "https://kn.itmedia.co.jp/kn/article/2611/30/2000003546/",
+    "https://cloud.watch.impress.co.jp/docs/event/2160937.html",
+    "https://dev.classmethod.jp/articles/reinvent-2026-ceo-keynote/",
+    "https://zooster.info/seminars/sawatte-manabu-seisei-ai-tcci-katsushika-20261216",
+    "https://www.dx-aomori.com/information/news/6372/",
+    "https://boxil.jp/mag/a11978/"
   ],
   "previous_titles": [
     "生成AIパスポート10月試験、申込は本日9/30 23:59まで",
@@ -569,6 +576,15 @@
     "AI Crew 大忘年会ハッカソン（12/19・飯田橋）",
     "AWS re:Invent 2026 基調講演（12/1現地）",
     "防衛省 Defense AI Vision 11月末めど公表予定（ビジネス+IT）",
-    "Japan's defence ministry to adopt defence AI vision（ANN）"
+    "Japan's defence ministry to adopt defence AI vision（ANN）",
+    "AIイノベーション検定 団体申込 本日12/2締切（再掲・12/2）",
+    "E資格 2027#1 申込受付中（再掲・12/2）",
+    "ビズアップ総研 トレンドセミナー 12/10（申込12/4まで）",
+    "年末年始にやっておきたいIT資格 ITパスポート・G検定・さくらのAI検定（キーマンズネット）",
+    "AWS re:Invent 2026 開幕 Ergo・Trainium3SR発表（クラウドWatch）",
+    "re:Invent 2026 CEO Keynote まとめ（DevelopersIO）",
+    "東商 触って学ぶ、生成AI実践セミナー 12/16（申込12/11まで）",
+    "青森県 自分の仕事に生成AIを活かすコツ 12/10 オンライン",
+    "高性能AI提供事業者に安全確保・報告義務 政府WG案で利用企業は何をすべきか（BOXIL）"
   ]
 }
