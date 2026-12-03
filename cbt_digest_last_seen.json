@@ -1,11 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://www.pref.aichi.jp/soshiki/owari/mental081209.html",
-      "title": "職場のメンタルヘルス対策セミナー（尾張会場・2026年12月9日）",
-      "first_seen": "2026-11-02"
-    },
-    {
       "url": "https://www.rodo.co.jp/faq/205024/",
       "title": "50人未満で対応どうする ストレスチェック義務に（労働新聞社）",
       "first_seen": "2026-11-09"
@@ -439,6 +434,51 @@
       "url": "https://newscast.jp/news/9939321",
       "title": "専門公認心理師 2026年度第2期申請受付（〜12月23日）",
       "first_seen": "2026-11-30"
+    },
+    {
+      "url": "https://www.tokushimas.johas.go.jp/form/2026mental_seminar_schedule.pdf",
+      "title": "ストレスチェック集団分析結果を活用した職場環境の改善（メンタルヘルス＆カウンセリング実践研修）",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://www.kagawas.johas.go.jp/seminar/responsible/entry-1489.html",
+      "title": "治療と仕事の両立支援事例検討会（Web研修会）",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://www.co-higashikanto.jp/cource/_1197/",
+      "title": "支部研修「カウンセラーのウェルビーイングを育む」",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://www.co-higashikanto.jp/soudan_kensyu/",
+      "title": "相談員研修「キャリアデザイン研修」企画・構築編",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://www.kokuchpro.com/event/11888bddbbea43fb93a023d7c4419a92",
+      "title": "ポジティブ感情カウンセリング基本講座（新認知行動療法×ポジティブ心理療法）",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000151.000002438.html",
+      "title": "「カスタマーハラスメント実態」調査結果 ― BtoC事業にカスハラ被害が多く、半数超で月1回以上発生",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://news.dellows.jp/1404655/",
+      "title": "カスハラ対策実施率は63.1％、消費者の87.9％が企業に好印象（法施行後調査）",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://j-lab.counselor.or.jp/list/202611051445/",
+      "title": "最近のメンタル不調者の傾向と産業カウンセラーへの期待 〜精神科産業医の立場から",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "url": "https://www.dailyshincho.jp/article/2026/11030600/",
+      "title": "日本で保険適用が始まった「不眠の認知行動療法（CBT-I）」― 睡眠薬より優先されるアプローチ",
+      "first_seen": "2026-12-03"
     }
   ]
 }
