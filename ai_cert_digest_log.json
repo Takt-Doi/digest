@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "previous_urls": [
     "https://guga.or.jp/outline/",
     "https://aws.amazon.com/jp/blogs/news/september-2026-new-offerings/",
@@ -293,7 +293,14 @@
     "https://www.techno-edge.net/article/2026/12/03/5889.html",
     "https://news.web.nhk/newsweb/na/nd-20261205de86700",
     "https://nk.jiho.jp/article/307211",
-    "https://itmedia.co.jp/news/article/2612/06/2000003749"
+    "https://itmedia.co.jp/news/article/2612/06/2000003749",
+    "https://certempire.com/aws-advanced-networking-specialty-retirement/",
+    "https://j-net21.smrj.go.jp/snavi2/articles/190118",
+    "https://j-net21.smrj.go.jp/snavi2/articles/185707",
+    "https://prtimes.jp/main/html/rd/p/000000008.000155883.html",
+    "https://www.sbbit.jp/article/cont1/189065",
+    "https://ryukyushimpo.jp/kyodo/entry-5630224.html",
+    "https://news.web.nhk/newsweb/na/nd-20261207de87865"
   ],
   "previous_titles": [
     "生成AIパスポート10月試験、申込は本日9/30 23:59まで",
@@ -652,6 +659,17 @@
     "全日本AIハッカソン2026 審査会レポート（テクノエッジ）",
     "政府 エッセンシャルサービスにAI導入加速へ 行動計画近く公表（NHK 12/5）",
     "AI導入、建設・医療で数値指標 政府が実行計画（12/2）",
-    "米NSA PQC移行勧告とAI大手の共同声明（ITmedia 12/6）"
+    "米NSA PQC移行勧告とAI大手の共同声明（ITmedia 12/6）",
+    "Google Get Certified 特別版 PAAトラック 申込12/9締切（再掲・12/8）",
+    "AI HACK 2026 第3回 応募締切12/9（再掲・12/8）",
+    "東洋経済 生成AIマスター講座 申込12/10（再掲・12/8）",
+    "東商 触って学ぶ生成AI実践セミナー 申込12/11（再掲・12/8）",
+    "AWS Advanced Networking Specialty ANS-C01 12/31で受験終了",
+    "とちぎビジネスAIセンター「実務者向けハンズオンで学ぶ業務改善スキル習得研修」受講者募集（募集延長）",
+    "中小機構「経営の意思決定を支える軍師AI ChatGPT活用【12月】」（オンライン・12/10）",
+    "がばいAIコンサルティング、「AIエージェント構築」「FDE人材活用」の2つのオンライン新講座を始動",
+    "政府がAI活用の行動計画を決定 ― 病院のAI導入率5割・建設4.8万人分の業務削減など分野別目標（12/7）",
+    "病院のAI活用「50％以上に」 看護師の離職率30％低減も目標に（共同通信・12/7）",
+    "政府 AI活用の行動計画まとめる 医療・建設などに重点導入へ（NHK・12/7）"
   ]
 }
