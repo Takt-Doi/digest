@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "previous_urls": [
     "https://guga.or.jp/outline/",
     "https://aws.amazon.com/jp/blogs/news/september-2026-new-offerings/",
@@ -325,7 +325,13 @@
     "https://cloud.google.com/learn/certification/generative-ai-leader?hl=en",
     "https://ai.watch.impress.co.jp/docs/news/2163901.html",
     "https://luma.com/6wa7xy6i",
-    "https://novaist.jp/articles/ai-sovereignty-resilience/"
+    "https://novaist.jp/articles/ai-sovereignty-resilience/",
+    "https://www.sbbit.jp/eventinfo/detail/91301",
+    "https://j-net21.smrj.go.jp/snavi2/articles/188121",
+    "https://j-net21.smrj.go.jp/snavi2/articles/195043",
+    "https://j-net21.smrj.go.jp/snavi2/articles/195044",
+    "https://j-net21.smrj.go.jp/snavi2/articles/196919",
+    "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html"
   ],
   "previous_titles": [
     "生成AIパスポート10月試験、申込は本日9/30 23:59まで",
@@ -737,6 +743,15 @@
     "Google Cloud Generative AI Leader 製品名変更に合わせ試験更新",
     "オンライン試験、3人に1人が不正経験。最多手法は「生成AI」利用（サーティファイ調査・12/11）",
     "【CODAS Risk Insight】法務・ビジネス目線から見たAI×プライバシーテックの意義と課題（12/14・X-BASE Shibuya）",
-    "安保3文書改定 有識者会議が12/11報告書提出 AI主権・復元力 閣議決定は12月中旬見通し"
+    "安保3文書改定 有識者会議が12/11報告書提出 AI主権・復元力 閣議決定は12月中旬見通し",
+    "東商 AI駆動経営 本日12/14 10:00申込締切（再掲・12/14）",
+    "東商 論点・仮説思考で磨くAI活用 申込12/15（再掲・12/14）",
+    "AI業務自動化 実践講座 会場申込12/18（再掲・12/14）",
+    "さくらのAI検定 通算第3回 申込12/21開始（再掲・12/14）",
+    "ビジネス+IT AIエージェント導入編 自社で何をAIに任せ、どこから始めるか（12/17・Zoom）",
+    "愛知県 仕事に活かすはじめての生成AI入門 活用編（1/15刈谷・1/23名古屋）",
+    "中小機構 No.134 生成AIで始めるデータ分析基礎 / No.135 生成AI時代の新マーケティング戦略（1/18〜2/8オンライン）",
+    "石川 産業大学経営講座デジタルセミナー AI活用による現場の変化と経営への展開（1/28・Zoom）",
+    "AI戦略本部12月会合 未開催 AI法含む制度見直し方針を検討中（12/14時点）"
   ]
 }
