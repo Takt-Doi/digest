@@ -1,56 +1,6 @@
 {
   "seen": [
     {
-      "url": "https://www.jpm1960.org/seminar/.assets/20261130%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85.pdf",
-      "title": "トラブルを防ぐ休職・復職判定とメンタル対応（2026年度 日本予防医学協会主催セミナー）",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://peatix.com/us/event/4949145",
-      "title": "産業メンタルヘルス通年セミナー（第7期）第7回「産業保健職向け 労働法セミナー」",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://www.kyoto.med.or.jp/medical-worker/training/application/sangyoui/3757/",
-      "title": "メンタルヘルス対策（産業医・精神科医交流会）",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://mhlw-cbt-training.ncnp.go.jp/training.html",
-      "title": "社交不安症に対する認知行動療法 eラーニング（CP26-3）",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://www.y-sinrisoudan.ne.jp/cognitive-seminar/cognitive-seminar-sp/",
-      "title": "認知療法・認知行動療法セミナー「夫婦・カップルの二者関係の認知行動療法」",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://jinjibu.jp/news/detl/26198/",
-      "title": "「2026年 職場の環境変化とストレス・パフォーマンスに関する調査」環境変化後に不調を感じた人は72.8%",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://jinjibu.jp/news/detl/26215/",
-      "title": "ストレスチェック受検者の実態調査：3人に1人が高ストレス判定を経験、対処したのは約半数",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://www.rodo.co.jp/column/226046/",
-      "title": "【安全衛生ブックレビュー】『初心者も安心！マンガ×事例でわかる中小企業のストレスチェックとメンタルヘルス』",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://www.jccpp.or.jp/faq/cbt.html",
-      "title": "公認心理師向け「認知療法・認知行動療法研修会」：2026年度は複数回実施予定、次回日程は未定",
-      "first_seen": "2026-11-12"
-    },
-    {
-      "url": "https://shirobon.net/medicalfee/latest/ika/r08_ika/r08i_ch2/r08i2_pa8/r08i28_sec1/r08i281_I003_2.html",
-      "title": "令和8年度診療報酬 I003-2 認知療法・認知行動療法：「公認心理師による心理支援を伴う場合」330点",
-      "first_seen": "2026-11-12"
-    },
-    {
       "url": "https://www.mhlw.go.jp/karoshi-symposium/page_wakayama.html",
       "title": "過労死等防止対策推進シンポジウム（和歌山会場ほか全国48会場）",
       "first_seen": "2026-11-14"
@@ -604,6 +554,51 @@
       "url": "https://t-pec.jp/work-work/article/550",
       "title": "【1,000人調査】働く人の7割がストレスを実感！年代別にみる職場の課題と企業の対策",
       "first_seen": "2026-12-12"
+    },
+    {
+      "url": "https://kanagawa.counselor.or.jp/seminar/2635037/",
+      "title": "【オンライン】産業カウンセラー倫理綱領研修",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://j-net21.smrj.go.jp/snavi2/articles/176550",
+      "title": "自分もチームも元気になる！メンタルヘルス研修【1月・午後】",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://www.city.yokohama.lg.jp/naka/event-bosyu/fukushi/kokosapo-08.html",
+      "title": "心のサポーター養成研修（ここサポ）",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://jinjibu.jp/seminar/detl/140718/",
+      "title": "マインドフルネスを活用したメンタルヘルス対策セミナー（講師：雨宮怜氏・坂入洋右氏）",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://www.hyorinsin.org/post/%E3%80%90%E6%98%8E%E6%B2%BB%E5%AE%89%E7%94%B0%E3%81%93%E3%81%93%E3%82%8D%E3%81%AE%E5%81%A5%E5%BA%B7%E8%B2%A1%E5%9B%A3-2027%E5%B9%B42%E6%9C%88%E7%A0%94%E4%BF%AE2%E8%AC%9B%E5%BA%A7%E3%81%AE%E3%81%94%E6%A1%88%E5%86%85%E3%80%91",
+      "title": "【臨床】明治安田こころの健康財団 2027年2月研修（2講座）",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://taste-jp.net/schema-therapy/",
+      "title": "【臨床】TASTEオンライン講座「摂食症に対するスキーマ療法」",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000028.000022890.html",
+      "title": "カスハラ対策義務化から1か月、認知度と実施状況は？（アルコム調査・2026年12月10日発表）",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/rd/p/000000038.000043787.html",
+      "title": "こころの不調を感じた人は約6割、専門家に相談・検査したのはわずか4.5%（emol・2026年12月11日発表）",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "url": "https://jinjibu.jp/kenko/article/detl/349/",
+      "title": "【2026年版】メンタルヘルス関連サービス、EAPの傾向と選び方",
+      "first_seen": "2026-12-14"
     }
   ]
 }
