@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "previous_urls": [
     "https://guga.or.jp/outline/",
     "https://aws.amazon.com/jp/blogs/news/september-2026-new-offerings/",
@@ -424,7 +424,16 @@
     "https://project.nikkeibp.co.jp/pc/atcl/19/06/21/00003/122400753/",
     "https://www.kyobun.co.jp/article/2026122301",
     "https://www.mext.go.jp/content/20261223-mxt_shuukyo01-000054295_006_02.pdf",
-    "https://news.web.nhk/newsweb/na/nd-20261224de97225"
+    "https://news.web.nhk/newsweb/na/nd-20261224de97225",
+    "https://aws.amazon.com/jp/blogs/news/updates-to-aws-certified-machine-learning-engineer-associate-mla-c02/",
+    "https://dev.to/ondrejka/aws-mla-c01-to-mla-c02-whats-changing-and-what-to-do-now-la",
+    "https://creator-square.connpass.com/event/413947/",
+    "https://supporterz-seminar.connpass.com/event/416564/",
+    "https://j-net21.smrj.go.jp/snavi2/articles/192759",
+    "https://www.kocci.or.jp/seminar/2026/12/91724/",
+    "https://news.web.nhk/newsweb/na/nd-20261225de97287",
+    "https://www.kyobun.co.jp/article/2026122502",
+    "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b"
   ],
   "previous_titles": [
     "生成AIパスポート10月試験、申込は本日9/30 23:59まで",
@@ -990,6 +999,21 @@
     "近畿経済産業局 生成AI 知財ビジネスマッチング 京都申込12/28（再掲・12/25）",
     "AWS ANS-C01 12/31最終受験日（再掲・12/25）",
     "AI法見直し 意見募集 締切1/17（再掲・12/25）",
-    "AI戦略本部12月会合 未開催（12/25時点）"
+    "AI戦略本部12月会合 未開催（12/25時点）",
+    "AWS MLA-C02 標準版 2027年初頭提供・MLA-C01日本語版終了へ（続報・12/26）",
+    "FDEの最前線 新年AI駆動開発大勉強会2027（1/19・渋谷）",
+    "エンジニアのためのAIエージェントシステム構築 アクセンチュア登壇（1/28）",
+    "豊中商工会議所 生成AI時代のSEO・LLMO戦略（2/3・17・24）",
+    "Web集客に役立つ生成AI活用セミナー 枚方（2/18・申込2/17）",
+    "2027年度予算案 12/25閣議決定 総額151兆6587億円",
+    "文科省 学校のAI活用環境整備 815億円 2027年度予算案",
+    "デジタル庁 第7回先進的AI利活用アドバイザリーボード ガイドライン改定方針案（12/25）",
+    "ITパスポート・SG・基本情報 年内最終受験日12/27（再掲・12/26）",
+    "近畿経済産業局 生成AI 知財ビジネスマッチング 京都申込12/28（再掲・12/26）",
+    "AWS ANS-C01 12/31最終受験日（再掲・12/26）",
+    "Google Cloud Professional Agentic Architect 実技ラボ期限12/31（再掲・12/26）",
+    "G検定2027#1 個人申込1/8（再掲・12/26）",
+    "AI法見直し 意見募集 締切1/17（再掲・12/26）",
+    "AI戦略本部12月会合 未開催（12/26時点）"
   ]
 }
