@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "previous_urls": [
     "https://guga.or.jp/outline/",
     "https://aws.amazon.com/jp/blogs/news/september-2026-new-offerings/",
@@ -477,7 +477,18 @@
     "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
     "https://www.sbbit.jp/article/cont1/189749",
     "https://www.mext.go.jp/content/20261224-mxt_kyoiku01-000054339_01.pdf",
-    "https://reseed.resemom.jp/article/2026/12/25/14876.html"
+    "https://reseed.resemom.jp/article/2026/12/25/14876.html",
+    "https://aws.amazon.com/jp/blogs/psa/2027-japan-all-aws-credentials-engineers-criteria/",
+    "https://aws.amazon.com/jp/blogs/news/2027-japan-all-aws-credentials-engineers/",
+    "https://ai-coding-dojo.connpass.com/event/417520/",
+    "https://jissen.connpass.com/event/417414/",
+    "https://aidea-engineers.connpass.com/event/416964/",
+    "https://eight-event.8card.net/meets/summit_ai/",
+    "https://ai-agentday.jp/",
+    "https://www.mintz.com/insights-center/viewpoints/54731/2026-02-06-ny-enacts-raise-act-amid-federal-ai-security-push-ai",
+    "https://aicomplianceatlas.com/law/new-york-raise-act",
+    "https://www.finnegan.com/en/insights/articles/colorado-replaces-landmark-ai-act-an-overview-of-the-new-sb-26-189-framework.html",
+    "https://www.mcdermottlaw.com/insights/colorado-ai-law-in-flux-comprehensive-replacement-bill-signed-after-federal-court-blocks-predecessors-enforcement/"
   ],
   "previous_titles": [
     "生成AIパスポート10月試験、申込は本日9/30 23:59まで",
@@ -1115,6 +1126,20 @@
     "デジタル庁、源内で使う国産基盤モデルの使用権を公募",
     "中教審 次期学習指導要領 答申 情報教育拡充（12/24）",
     "中教審、次期学習指導要領を答申…2030年度から順次実施",
-    "AI法見直し 意見募集 締切1/17（再掲・12/30）"
+    "AI法見直し 意見募集 締切1/17（再掲・12/30）",
+    "2027 Japan All AWS Credentials Engineers 全冠要件にMicrocredentials 10種追加",
+    "AIコーディング道場勉強会 #14（1/12 19:00〜21:00・オンライン）",
+    "AI時代の勉強法勉強会（1/16 11:00〜18:00・東京 水道橋／オンライン）",
+    "デジタル庁「AI駆動開発実践ガイドブック」を1時間で要点解説（1/29 19:00〜・オンライン／大阪）",
+    "Meets 第6回 AI戦略サミット in 東京（2/10 14:00〜20:30・グランドハイアット東京）",
+    "AI Agent Day 2027（2/25〜26・オンライン）",
+    "米ニューヨーク州 RAISE法 2027/1/1施行",
+    "米コロラド州 AI法 SB 26-189 2027/1/1適用",
+    "AWS ANS-C01 本日12/31最終受験日（再掲・12/31）",
+    "Google Cloud Professional Agentic Architect 実技ラボ 本日12/31期限（再掲・12/31）",
+    "AI・人工知能EXPO NEO 2027 無料登録1/6まで（再掲・12/31）",
+    "ITパスポート・SG・基本情報 新申込サイト1/7開設（再掲・12/31）",
+    "G検定2027#1 個人申込1/8（再掲・12/31）",
+    "AI法見直し 意見募集 締切1/17（再掲・12/31）"
   ]
 }
